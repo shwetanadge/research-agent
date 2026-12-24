@@ -56,7 +56,7 @@ research_agent/
 
 **1. Clone the repository**
 ```bash
-git clone https://github.com/your-username/research_agent.git
+git clone https://github.com/shwetanadge/research_agent.git
 cd research_agent
 ```
 
